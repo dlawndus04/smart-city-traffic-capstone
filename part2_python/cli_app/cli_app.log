@@ -1,0 +1,11 @@
+2026-12-08 15:41:58,348 | INFO | traffic_cli | Command 'lookup' with arguments {'command': 'lookup', 'date': '2017-06-15 08:00', 'day_type': 'weekday', 'start': 6, 'end': 10}
+2026-12-08 15:41:59,833 | INFO | traffic_cli | Command 'peak' with arguments {'command': 'peak', 'date': None, 'day_type': 'weekday', 'start': 6, 'end': 10}
+2026-12-08 15:42:00,924 | INFO | traffic_cli | Command 'peak' with arguments {'command': 'peak', 'date': None, 'day_type': 'weekend', 'start': 6, 'end': 10}
+2026-12-08 15:42:02,090 | INFO | traffic_cli | Command 'compare' with arguments {'command': 'compare', 'date': None, 'day_type': 'weekday', 'start': 6, 'end': 10}
+2026-12-08 15:42:03,211 | INFO | traffic_cli | Command 'best' with arguments {'command': 'best', 'date': None, 'day_type': 'weekday', 'start': 6, 'end': 10}
+2026-12-08 15:42:04,295 | INFO | traffic_cli | Command 'lookup' with arguments {'command': 'lookup', 'date': '15/06/2017', 'day_type': 'weekday', 'start': 6, 'end': 10}
+2026-12-08 15:42:04,562 | ERROR | traffic_cli | Invalid date '15/06/2017'. Use the format YYYY-MM-DD HH:MM, e.g. 2017-06-15 08:00
+2026-12-08 15:42:05,423 | INFO | traffic_cli | Command 'best' with arguments {'command': 'best', 'date': None, 'day_type': 'weekday', 'start': 10, 'end': 6}
+2026-12-08 15:42:05,660 | ERROR | traffic_cli | Invalid time window 10 to 6. Use hours from 0 to 24, with start before end.
+2026-12-08 15:42:06,523 | INFO | traffic_cli | Command 'lookup' with arguments {'command': 'lookup', 'date': None, 'day_type': 'weekday', 'start': 6, 'end': 10}
+2026-12-08 15:42:06,743 | ERROR | traffic_cli | lookup needs a date, e.g. --date "2017-06-15 08:00"
