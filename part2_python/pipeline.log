@@ -1,0 +1,22 @@
+2026-12-08 15:41:50,514 | INFO | pipeline | Pipeline started
+2026-12-08 15:41:50,612 | INFO | pipeline | Loaded ../data/Metro_Interstate_Traffic_Volume.csv: 48204 rows and 9 columns
+2026-12-08 15:41:50,613 | INFO | pipeline | Schema check passed: all 9 expected columns are present
+2026-12-08 15:41:50,639 | WARNING | pipeline | Standardised 1730 weather_description values to lower case (e.g. 'Sky is Clear' became 'sky is clear')
+2026-12-08 15:41:50,655 | INFO | pipeline | Parsed date_time: from 2012-10-02 09:00:00 to 2018-09-30 23:00:00
+2026-12-08 15:41:50,679 | WARNING | pipeline | Dropped 17 exact duplicate rows (every column identical)
+2026-12-08 15:41:50,685 | WARNING | pipeline | Dropped 7612 rows that repeated an hour (kept the first weather label of each hour)
+2026-12-08 15:41:51,122 | WARNING | pipeline | Copied holiday names to 1150 more rows (53 holiday dates)
+2026-12-08 15:41:51,124 | WARNING | pipeline | Found 10 temperatures of 0 K: set to missing, to be imputed
+2026-12-08 15:41:51,126 | WARNING | pipeline | Found 1 rain values above 300 mm: set to missing, to be imputed
+2026-12-08 15:41:51,341 | WARNING | pipeline | Imputed 10 missing temp values with the median of the same month
+2026-12-08 15:41:51,347 | WARNING | pipeline | Imputed 1 missing rain_1h values with the median of the same month
+2026-12-08 15:41:51,875 | INFO | pipeline | Saved ../data/traffic_clean.csv: 40575 rows and 9 columns
+2026-12-08 15:41:51,886 | INFO | feature_engineering | Before feature engineering: 40575 rows and 9 columns
+2026-12-08 15:41:51,993 | INFO | feature_engineering | After feature engineering: 40575 rows and 37 columns
+2026-12-08 15:41:54,050 | INFO | pipeline | Saved ../data/traffic_features.csv: 40575 rows and 37 columns
+2026-12-08 15:41:54,835 | INFO | visualizations | Saved figure: figures/fig1_hourly_profile.png
+2026-12-08 15:41:55,081 | INFO | visualizations | Saved figure: figures/fig2_day_of_week.png
+2026-12-08 15:41:55,382 | INFO | visualizations | Saved figure: figures/fig3_weather.png
+2026-12-08 15:41:55,745 | INFO | visualizations | Saved figure: figures/fig4_distribution.png
+2026-12-08 15:41:55,746 | INFO | visualizations | All charts saved in the figures folder
+2026-12-08 15:41:55,746 | INFO | pipeline | Pipeline finished
