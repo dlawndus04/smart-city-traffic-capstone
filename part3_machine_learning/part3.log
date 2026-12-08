@@ -1,0 +1,4 @@
+2026-12-08 16:29:19,943 | INFO | 2459438990 | Loaded traffic_features.csv: 40575 rows and 37 columns
+2026-12-08 16:29:25,587 | INFO | 1989434940 | Saved models/traffic_model.joblib and models/risk_model.joblib
+2026-12-08 16:37:27,408 | INFO | 2459438990 | Loaded traffic_features.csv: 40575 rows and 37 columns
+2026-12-08 16:37:31,740 | INFO | 1989434940 | Saved models/traffic_model.joblib and models/risk_model.joblib
