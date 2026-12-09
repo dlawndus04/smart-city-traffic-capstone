@@ -4,3 +4,8 @@
 2026-12-08 16:37:31,740 | INFO | 1989434940 | Saved models/traffic_model.joblib and models/risk_model.joblib
 2026-12-09 13:59:16,450 | INFO | 2459438990 | Loaded traffic_features.csv: 40575 rows and 37 columns
 2026-12-09 14:21:37,436 | INFO | 2459438990 | Loaded traffic_features.csv: 40575 rows and 37 columns
+2026-12-09 14:22:47,490 | INFO | 2306512306 | Trained the neural network: final training MAE 295
+2026-12-09 14:22:50,112 | INFO | 1230035186 | Saved models/traffic_nn.keras
+2026-12-09 14:23:29,387 | INFO | 203025747 | Calculated SHAP values for 300 test hours
+2026-12-09 14:37:58,636 | INFO | 2459438990 | Loaded traffic_features.csv: 40575 rows and 37 columns
+2026-12-09 14:39:43,686 | INFO | 1297148939 | Logged run linear_regression: MAE 803.0, R2 0.734

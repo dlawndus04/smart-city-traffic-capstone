@@ -1,0 +1,24 @@
+artifact_path: /content/drive/MyDrive/Colab Notebooks/capstone/part3_machine_learning/mlflow/artifacts/traffic-volume/models/m-793a206e1419405891c665f309a27d4c/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.6.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.1
+model_id: m-793a206e1419405891c665f309a27d4c
+model_size_bytes: 12798
+model_uuid: m-793a206e1419405891c665f309a27d4c
+prompts: null
+run_id: bae19a0e326a40de911c389ac8ed8327
+utc_time_created: '2026-12-09 14:39:15.610947'
