@@ -1,0 +1,13 @@
+year_month,mae,avg_temp_c,month,temp_vs_normal,temperature_drift,status
+2017-10,208.7,10.0,10,0.2,False,PASS
+2017-11,273.9,0.7,11,-2.3,False,PASS
+2017-12,352.9,-7.4,12,-0.8,False,ALERT
+2018-01,317.0,-8.9,1,-0.1,False,ALERT
+2018-02,243.4,-9.4,2,-2.4,False,PASS
+2018-03,232.9,-0.4,3,0.4,False,PASS
+2018-04,317.0,2.5,4,-4.3,True,ALERT
+2018-05,191.0,18.8,5,4.3,True,PASS
+2018-06,170.9,21.8,6,1.7,False,PASS
+2018-07,192.8,22.5,7,0.2,False,PASS
+2018-08,178.0,21.8,8,1.1,False,PASS
+2018-09,190.9,17.4,9,-0.8,False,PASS

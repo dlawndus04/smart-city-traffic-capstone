@@ -9,3 +9,17 @@
 2026-12-09 14:23:29,387 | INFO | 203025747 | Calculated SHAP values for 300 test hours
 2026-12-09 14:37:58,636 | INFO | 2459438990 | Loaded traffic_features.csv: 40575 rows and 37 columns
 2026-12-09 14:39:43,686 | INFO | 1297148939 | Logged run linear_regression: MAE 803.0, R2 0.734
+2026-12-09 14:51:16,983 | INFO | 2459438990 | Loaded traffic_features.csv: 40575 rows and 37 columns
+2026-12-09 14:51:18,164 | INFO | recommender | Recommendation for weekday 10-15 None: 10:00
+2026-12-09 14:51:18,191 | INFO | recommender | Recommendation for weekday 6-10 None: 9:00
+2026-12-09 14:51:18,214 | INFO | recommender | Recommendation for weekday 14-20 None: 19:00
+2026-12-09 14:51:18,232 | INFO | recommender | Recommendation for weekend 9-18 None: 9:00
+2026-12-09 14:51:18,254 | INFO | recommender | Recommendation for weekday 15-20 Snow: 19:00
+2026-12-09 14:51:18,275 | WARNING | recommender | Only 12 records for some hours (weekday, Fog): treat with caution
+2026-12-09 14:51:18,277 | INFO | recommender | Recommendation for weekday 6-10 Fog: 9:00
+2026-12-09 14:51:18,299 | INFO | recommender | Recommendation for weekday 6-10 None: 9:00
+2026-12-09 14:51:18,309 | INFO | recommender | Recommendation for weekday 10-15 None: 10:00
+2026-12-09 14:51:18,320 | INFO | recommender | Recommendation for weekday 15-20 None: 19:00
+2026-12-09 14:51:18,328 | INFO | recommender | Recommendation for weekend 6-10 None: 6:00
+2026-12-09 14:51:18,336 | INFO | recommender | Recommendation for weekend 10-15 None: 10:00
+2026-12-09 14:51:18,344 | INFO | recommender | Recommendation for weekend 15-20 None: 19:00
