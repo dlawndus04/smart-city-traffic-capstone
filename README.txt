@@ -46,3 +46,7 @@ fastapi, httpx.
 - MLflow tracks 5 runs over 2 experiments, with a registered champion model.
 - Monitoring of the test year: 9 PASS and 3 ALERT months, caused by holidays and snowstorms.
 - Errors are about 2x higher on holidays and 2.3x in snow (see responsible_ai_report.pdf).
+
+## Disclosure of AI Usage in the project
+This project has been planned, executed and analyzed by Joo Yeon while there were usage of Claude in the process of coding.
+However, reports, analysis remarks, dashboards and insights were manually done.
